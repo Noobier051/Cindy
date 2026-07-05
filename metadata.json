@@ -1,0 +1,6 @@
+{
+  "name": "Kirschblüten-Oase",
+  "description": "Eine inspirierende Motivations- und Experten-App für Cindy, gestaltet im sanften Kirschblüten-Design mit emotionalem Check-in, Erfolgs-Tagebuch, interaktiver Wut-Ecke, Lagerfeuer und AI-Experten für LARP (Vampire) und psychotherapeutische Interventionen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
